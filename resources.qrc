@@ -1,0 +1,8 @@
+<RCC>
+    <qresource prefix="/icons">
+        <file>icons/anime.png</file>
+        <file>icons/anime-16x16.ico</file>
+        <file>icons/anime-32x32.ico</file>
+        <file>icons/anime-64x64.ico</file>
+    </qresource>
+</RCC>

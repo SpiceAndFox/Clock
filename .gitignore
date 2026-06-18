@@ -1,0 +1,117 @@
+# Build directories
+build*/
+build-*/
+Build*/
+*-build-*/
+
+# Qt Creator files
+*.autosave
+*.user
+*.user.*
+*.pro.user*
+*.pro.user.*
+*.creator.user*
+*.creator.user.*
+*.config
+*.cflags
+*.cxxflags
+*.includes
+*.files
+*.makeparameters
+*.qmldir
+*.qmlproject.user
+
+# Compiled Object files
+*.o
+*.obj
+*.objdump
+*.elf
+*.map
+*.d
+*.gcda
+*.gcno
+*.gcov
+
+# Precompiled Headers
+*.gch
+*.pch
+*.pchi
+*.pchi.debug
+*.pchi.release
+
+# Libraries
+*.lib
+*.a
+*.la
+*.lo
+*.dll
+*.dylib
+*.so
+*.so.*
+
+# Executables
+*.exe
+*.out
+*.app
+*.app/*
+*.ipa
+*.apk
+*.aab
+
+# MOC generated files
+moc_*.cpp
+moc_*.h
+qrc_*.cpp
+ui_*.h
+*.moc
+
+# CMake generated files
+CMakeCache.txt
+CMakeFiles/
+CMakeScripts/
+cmake_install.cmake
+Makefile
+*.cmake
+!CMakeLists.txt
+
+# QMake generated files
+.qmake.stash
+
+# Debug / Release
+debug/
+release/
+Debug/
+Release/
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.~*
+*.orig
+*.bak
+
+# Compiler / Toolchain
+*.manifest
+*.def
+*.exp
+
+# Resources
+*.qm
+*.qmlc
+*.jsc
+
+# App packaging
+*.dmg
+*.pkg
+*.msi
+*.deb
+*.rpm
+*.tar.gz
+*.zip
+
+# Qt Creator backup files
+*.autosave.*
+*_autosave*
